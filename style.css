@@ -1,0 +1,84 @@
+body{
+    font-family: "Open Sans", sans-serif;
+    color: #1B1B1B;
+    background-color: #F5F4F0;
+}
+
+#container{
+    width: 1120px;
+    margin: 15px auto;
+    box-sizing: border-box;
+    padding-top: 20px;
+}
+
+#busan img{
+    border-radius: 28px;
+    margin-bottom: 24px;
+    width: 1110px;
+    height: 660px;
+    padding: 5px;
+}
+
+#busan p, #container p{
+    text-align: center;
+    font-style: italic;
+    color: #696969;
+}
+
+#container p{
+    margin-bottom: 60px;
+}
+
+#destinos p{
+    text-align: left;
+    font-style: italic;
+    color: #696969;
+}
+
+#destinos p + p{
+    font-weight: bold;
+    color: #333333;;
+    font-style: normal;
+}
+
+#destinos img{
+    border-radius: 28px;
+    width: 1120px;
+    height: 350px;
+}
+
+li{
+    color: #0C51A7;
+    font-weight: bold;
+}
+
+#parque li{
+    color: #591B98;
+}
+
+#parque li + li{
+    color: #E5245E;
+}
+
+#parque li + li + li{
+    color: #E95E10;
+}
+
+hr{
+    margin: 40px 0 60px 0;
+    border: 1px solid #D9D9D9;
+}
+
+h1{
+    margin-bottom: 40px;
+}
+
+h3{
+    color: #333333;
+}
+
+h4{
+    color: #E1624F;
+    text-transform: uppercase;
+}
+
